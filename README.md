@@ -48,7 +48,25 @@ Aşağıda geliştirdiğim etkileşimli yapay zekâ, deneyim ve kurumsal yöneti
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3 align="center">⚡ Break the AI</h3>
+      <p align="center">
+        <a href="https://github.com/sevcanncll/break-the-AI-showcase">
+          <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="Repository" />
+        </a>
+      </p>
+      <p>Kurumsal fuarlar ve hackathon standları için Node.js, Express ve Socket.IO ile geliştirilmiş; çift monitörlü (Dual-Monitor) ve gerçek zamanlı senkronize AI Prompt Injection yarışma platformu.</p>
+      <p><b>Öne Çıkanlar:</b></p>
+      <ul>
+        <li>Oyuncu Terminali ve dev Seyirci/Arena ekranı arasında canlı Keystroke Aynası &amp; Hall of Fame senkronizasyonu</li>
+        <li>Google Gemini API + internet kesintisinde çalışan yerleşik offline AI savunma simülatörü</li>
+        <li>KVKK onaylı Lead Capture, Admin kontrol paneli, Web Audio API ses efektleri ve 1-tıkla CSV dışa aktarım</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/sevcanncll/break-the-AI-showcase"><b>Projeyi İncele →</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center">📅 Randevu Takip Sistemi</h3>
       <p align="center">
         <a href="https://github.com/sevcanncll/appointment-system-showcase">
@@ -73,9 +91,9 @@ Aşağıda geliştirdiğim etkileşimli yapay zekâ, deneyim ve kurumsal yöneti
 
 ### 🛠️ Yetkinlikler & Teknolojiler
 
-- **Yapay Zekâ & Entegrasyon:** Prompt Engineering, LLM Entegrasyonları, AI Destekli Web Çözümleri
-- **Web Geliştirme:** JavaScript / TypeScript, React, HTML5, CSS3 / Tailwind CSS, PHP
-- **Veri & Altyapı:** MySQL, SQLite, RESTful API'ler, Git & GitHub
+- **Yapay Zekâ & Entegrasyon:** Prompt Engineering, LLM Entegrasyonları (Google Gemini), AI Destekli Web Çözümleri
+- **Web Geliştirme:** JavaScript / TypeScript, Node.js, Express, Socket.IO, React, HTML5, CSS3 / Tailwind CSS, PHP
+- **Veri & Altyapı:** MySQL, SQLite, RESTful API'ler, WebSockets, Git & GitHub
 
 ---
 
