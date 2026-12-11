@@ -6,7 +6,7 @@ Bilgisayar mühendisi ve yazılım geliştiriciyim. Yapay zekâ entegrasyonları
 
 ### 🌟 Öne Çıkan Projelerim
 
-Aşağıda geliştirdiğim etkileşimli yapay zekâ ve deneyim tabanlı web uygulamalarını inceleyebilirsiniz:
+Aşağıda geliştirdiğim etkileşimli yapay zekâ, deneyim ve kurumsal yönetim tabanlı web uygulamalarını inceleyebilirsiniz:
 
 <table>
   <tr>
@@ -47,6 +47,26 @@ Aşağıda geliştirdiğim etkileşimli yapay zekâ ve deneyim tabanlı web uygu
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">📅 Randevu Takip Sistemi</h3>
+      <p align="center">
+        <a href="https://github.com/sevcanncll/appointment-system-showcase">
+          <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="Repository" />
+        </a>
+      </p>
+      <p>Kurumsal toplantı odaları için PHP 8 ve SQLite ile geliştirilmiş; rol tabanlı takvim planlama, otomatik Outlook/<code>.ics</code> takvim davetiyeleri, toplantı sonucu/satış hacmi takibi ve PDF verimlilik raporlaması sunan web uygulaması.</p>
+      <p><b>Öne Çıkanlar:</b></p>
+      <ul>
+        <li>Rol tabanlı erişim kontrolü (Süper Admin, Yetkili, Müşteri) ve çakışmasız slot yönetimi</li>
+        <li>Soket tabanlı SMTP istemcisi ile otomatik e-posta ve <code>.ics</code> takvim davetiyesi gönderimi</li>
+        <li>Toplantı sonucu/satış takibi, CLI hatırlatma otomasyonu ve yazdırılabilir PDF verimlilik raporu</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/sevcanncll/appointment-system-showcase"><b>Projeyi İncele →</b></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -55,7 +75,7 @@ Aşağıda geliştirdiğim etkileşimli yapay zekâ ve deneyim tabanlı web uygu
 
 - **Yapay Zekâ & Entegrasyon:** Prompt Engineering, LLM Entegrasyonları, AI Destekli Web Çözümleri
 - **Web Geliştirme:** JavaScript / TypeScript, React, HTML5, CSS3 / Tailwind CSS, PHP
-- **Veri & Altyapı:** MySQL, RESTful API'ler, Git & GitHub
+- **Veri & Altyapı:** MySQL, SQLite, RESTful API'ler, Git & GitHub
 
 ---
 
